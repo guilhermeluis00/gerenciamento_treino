@@ -1,0 +1,6 @@
+uvicorn
+dotenv
+bcrypt
+psycopg2-binary
+pyjwt
+fastapi
